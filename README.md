@@ -4,7 +4,9 @@ I'm a software engineer in New York City. I studied architecture at Berkeley and
 
 ## 🛠️ Recent work
 
-**[PenguinBox](https://penguinbox.dev)**: each agent runs in its own Firecracker microVM, with its files and packages kept between messages. Built with a team of three; I implemented pause/resume, which saves each VM's memory and disk to Cloud Storage so an agent picks up right where it left off. [Case study](https://penguinbox.dev) · [Code](https://github.com/penguinboxteam/PenguinBox)
+**[PenguinBox](https://penguinbox.dev)**: each agent runs in its own Firecracker microVM, with its files and packages kept between messages. Built with a team of three; I implemented pause/resume, which saves each VM's memory and disk to Cloud Storage so an agent picks up right where it left off. 
+[Case study](https://penguinbox.dev) 
+[Code](https://github.com/penguinboxteam/PenguinBox)
 
 ## 📫 Get in touch
 
