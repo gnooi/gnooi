@@ -10,8 +10,8 @@ I'm a software engineer in New York City. I studied architecture at Berkeley and
 
 An AI agent sandbox platform, built with a team of three. Each agent runs in its own Firecracker microVM that sleeps when idle and wakes in about 2 seconds.
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Firecracker](https://img.shields.io/badge/Firecracker-FF9900) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?logo=googlecloud&logoColor=white)
+![Python](https://img.shields.io/badge/Python-EEEEEE?logo=python&logoColor=555555) ![Firecracker](https://img.shields.io/badge/Firecracker-EEEEEE) ![FastAPI](https://img.shields.io/badge/FastAPI-EEEEEE?logo=fastapi&logoColor=555555) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-EEEEEE?logo=googlecloud&logoColor=555555)
 
 ## 📫 Get in touch
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/gnooi) [![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:hellognooi@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-EEEEEE?logo=linkedin&logoColor=555555)](https://linkedin.com/in/gnooi) [![Email](https://img.shields.io/badge/Email-EEEEEE?logo=gmail&logoColor=555555)](mailto:hellognooi@gmail.com)
