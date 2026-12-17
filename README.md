@@ -1,6 +1,8 @@
 # Hi, I'm Lily 👋
 
-I'm a software engineer in New York City building infrastructure for AI agents.
+I'm a software engineer in New York City building infrastructure for AI agents 🤖
+
+Outside of work, I volunteer as a photographer at Brooklyn Bridge Park 📷
 
 ## 🛠️ Recent work
 
